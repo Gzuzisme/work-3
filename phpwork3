@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ใบงานที่ 3</title>
+    <style>
+        body {
+            font-family: sans-serif;
+        }
+        .container {
+            display: flex;
+            gap: 150px; /* เว้นระยะห่างระหว่างสองฝั่ง */
+        }
+        .column {
+            line-height: 1.8;
+        }
+        h3 {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<?php
+// --- กำหนดตัวแปรสำหรับฝั่งซ้าย ---
+$a = 3;
+$b = 4;
+$sum = $a + $b;
+
+// --- กำหนดตัวแปรสำหรับฝั่งขวา ---
+$A = "B";
+$double_A = 20.5; // ใช้สำหรับแสดง $$A
+$B = 20.5;
+?>
+
+<div class="container">
+    <div class="column">
+        <h3>ผลลัพธ์</h3>
+        <?php
+        echo "ค่าของ \$a คือ " . $a . "<br>";
+        echo "ค่าของ \$b คือ " . $b . "<br>";
+        echo "ผลรวมของ \$a และ \$b คือ " . $sum . "<br>";
+        ?>
+    </div>
+
+    <div class="column">
+        <h3>ผลลัพธ์</h3>
+        <?php
+        echo "\$A=" . $A . "<br>";
+        echo "\$\$A=" . $double_A . "<br>";
+        echo "\$B=" . $B . "<br>";
+        ?>
+    </div>
+</div>
+
+</body>
+</html>
